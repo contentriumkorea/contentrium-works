@@ -2,7 +2,7 @@
 
 <h1 align="center">Contentrium Works</h1>
 <p align="center"><strong>작업은 정리하고, 다음 사람은 이어서.</strong><br>영상·문서·기획·지원사업부터 개발까지, 팀의 프로젝트 파일과 작업 기록을 관리하는 Codex 스킬입니다.</p>
-<p align="center"><a href="https://github.com/contentriumkorea/contentrium-works/releases/latest"><img src="https://img.shields.io/badge/version-1.0.10-16785e" alt="Version 1.0.10"></a> <a href="docs/installation.md"><img src="https://img.shields.io/badge/Codex-Skill-153b40" alt="Codex Skill"></a></p>
+<p align="center"><a href="https://github.com/contentriumkorea/contentrium-works/releases/latest"><img src="https://img.shields.io/badge/version-1.0.11-16785e" alt="Version 1.0.11"></a> <a href="docs/installation.md"><img src="https://img.shields.io/badge/Codex-Skill-153b40" alt="Codex Skill"></a></p>
 <p align="center"><a href="#빠르게-시작하기">설치하기</a> · <a href="https://github.com/contentriumkorea/contentrium-works/releases/latest/download/contentrium-works.zip">다운로드</a> · <a href="#사용-모습">사용 모습</a> · <a href="docs/installation.md">상세 안내</a></p>
 
 ---
@@ -84,7 +84,7 @@
 
 OS 전용 실행 파일 없이 동일한 문서 기반 ZIP을 사용합니다. 실제 설치 위치는 각 환경에서 확인하고, 공유 파일명·경로 인용·상대 링크·수신 PC의 자산 연결을 검증합니다. 개인 도구 설정은 각자 유지합니다.
 
-**Mac 실기기 검증은 아직 수행하지 않았습니다.** v1.0.10의 검증은 패키지 정적 검사와 Windows 압축 해제·파일 비교입니다. macOS 설치·새 대화 인식·파일 작업와 Windows↔macOS Dropbox 왕복은 미검증이며 완전 호환을 보장하지 않습니다. [설치 절차와 검증 범위](references/installation.md)
+v1.0.11은 ZIP 압축 해제 후 파일을 원본과 비교했습니다. Windows와 macOS에서 새 대화 인식, 실제 프로젝트 작업 및 Dropbox 동기화는 검증하지 않았습니다.
 
 ## 적용 범위와 제한
 
